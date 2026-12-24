@@ -20,3 +20,9 @@ Trapped inside a dark dungeon arena, you face wave after wave of Skeletons and B
 * **Move:** `W` `A` `S` `D` / Arrow Keys
 * **Sword Attack:** Left Click / `K`
 * **Bow Attack:** Right Click / `J`
+
+### 🛠️ About the Project
+
+Built from the ground up in Unreal Engine 5 using PaperZD and Blueprints as a 2D action gameplay programming project.
+
+How many waves can you survive? Drop your highest wave count in the comments below—and feel free to share any feedback!
